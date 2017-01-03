@@ -9,12 +9,11 @@ html{
   overflow-y: visible;
 }
 
-@import '../scss/variables';
 @import '~bulma';
 
-@import '../scss/elements/_all';
+@import './elements/_all';
 
 $fa-font-path: '~font-awesome/fonts/';
 @import '~font-awesome/scss/font-awesome';
 
-@import '../scss/animate.css';
+@import 'animate';

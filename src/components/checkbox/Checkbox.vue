@@ -95,13 +95,13 @@ export default {
     border: 1px solid gainsboro;
     content: "";
     display: inline-block;
+    width: 16px;
     height: 16px;
     left: 0;
     position: absolute;
     transition: 0.2s ease-in-out;
     -o-transition: 0.2s ease-in-out;
     -webkit-transition: 0.2s ease-in-out;
-    width: 16px;
     outline: none !important;
   }
   &.on:after{
